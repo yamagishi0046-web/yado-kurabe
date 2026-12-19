@@ -42,6 +42,11 @@ td:nth-child(2){color:var(--price);font-weight:800;font-size:15px}
 td:first-child{width:99%;line-height:1.5}
 td:first-child a{display:block;padding:4px 0;min-height:28px;text-decoration:none;font-weight:600;color:var(--link)}
 td:first-child a:hover{text-decoration:underline}
+.towns td:first-child{width:auto;white-space:nowrap;font-weight:700}
+.towns .tn{display:block;font-size:12px;font-weight:400;color:var(--muted)}
+.towns td:nth-child(2){width:99%;white-space:normal;color:inherit;font-size:14px;line-height:1.5}
+.towns td:nth-child(2) a{display:block;padding:4px 0;min-height:28px;text-decoration:none;font-weight:600;color:var(--link)}
+.towns td:nth-child(3){color:var(--price);font-weight:800;font-size:15px}
 
 /* ボタン: 楽天トラベル型の赤 */
 .cta{display:flex;flex-direction:column;gap:2px;align-items:center;justify-content:center;min-height:52px;margin:12px 0 6px;padding:10px 16px;border-radius:6px;
