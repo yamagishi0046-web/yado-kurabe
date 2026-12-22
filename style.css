@@ -79,6 +79,8 @@ footer{margin-top:56px;padding-top:16px;border-top:1px solid var(--line);color:v
 .fresh{font-size:12.5px;color:var(--muted)}
 .hero-n{margin-top:8px;font-size:34px;font-weight:800;letter-spacing:-.02em;line-height:1.1;color:var(--price);font-variant-numeric:tabular-nums}
 .hero-n small{font-size:13px;font-weight:600;color:var(--muted);margin-left:6px;letter-spacing:0}
+.hero-c{margin-top:8px;font-size:15px;font-weight:700;line-height:1.5}
+.hero-c a{display:inline-block;padding:4px 0}
 .hero-s{margin-top:6px;font-size:14px;color:var(--muted)}
 .hero-s b{color:var(--fg)}
 .hero-why{margin:10px 0 0;font-size:14px;line-height:1.65}
