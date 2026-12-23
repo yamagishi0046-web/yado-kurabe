@@ -61,6 +61,7 @@ td:first-child a:hover{text-decoration:underline}
 .alt-b{display:flex;align-items:center;justify-content:center;min-height:44px;margin:6px 0;padding:8px 14px;border:1px solid var(--brand);border-radius:4px;color:var(--brand-d);background:#fff;
   text-decoration:none;font-weight:700;font-size:14px;text-align:center}
 .alt-b:hover{background:var(--brand-bg)}
+.alt img{display:block;height:1px}
 .pick{border:2px solid var(--brand);border-radius:6px;padding:12px 14px 10px;background:#fff;margin:10px 0 12px}
 .pick-l{display:inline-block;font-size:12px;color:#fff;background:var(--brand);font-weight:800;padding:2px 8px;border-radius:3px;margin-bottom:8px}
 .pick-n{font-size:17px;font-weight:700;line-height:1.5}
